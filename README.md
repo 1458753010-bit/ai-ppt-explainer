@@ -5,7 +5,7 @@
 [![License](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE)
 [![Platform](https://img.shields.io/badge/Platform-Windows-lightgrey.svg)]()
 
-[中文文档](README_CN.md) | English
+[中文文档](https://github.com/1458753010-bit/ai-ppt-explainer/blob/main/README_CN.md) | English
 
 An automated Python tool that converts PowerPoint presentations into AI-narrated MP4 videos with subtitles.
 
@@ -21,13 +21,13 @@ An automated Python tool that converts PowerPoint presentations into AI-narrated
 ## 🎬 Demo
 
 ### Input PPT
-![Input PPT](assets/demo-output.png)
+![Input PPT](https://raw.githubusercontent.com/1458753010-bit/ai-ppt-explainer/main/assets/demo-output.png)
 
 ### Generated Video with Subtitles
-![Video Demo](assets/demo-video.png.png)
+![Video Demo](https://raw.githubusercontent.com/1458753010-bit/ai-ppt-explainer/main/assets/demo-video.png.png)
 
 ### Output Files
-![Output Files](assets/demo-output-Detailed-document.png)
+![Output Files](https://raw.githubusercontent.com/1458753010-bit/ai-ppt-explainer/main/assets/demo-output-Detailed-document.png)
 
 ---
 
