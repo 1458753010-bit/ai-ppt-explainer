@@ -1,15 +1,3 @@
-好的！我现在重新生成完整的英文 README，你保存到本地后推上去。
-
----
-
-操作步骤
-
-1. 创建 README.md 文件
-
-在本地项目目录 `D:\工作\APP自动讲解（本地电脑）\aippt讲解\ai-ppt-explainer` 下：
-
-用记事本或 VS Code 创建 `README.md` 文件，把以下内容完整粘贴进去：
-
 ```markdown
 # AI PPT Explainer
 
